@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="menuBtn">Toggle Menu</button>
+
+<div id="menu">
+    <p>Home</p>
+    <p>About</p>
+    <p>Contact</p>
+</div>
+
+<script>
+const btn = document.getElementById("menuBtn");
+const menu = document.getElementById("menu");
+
+btn.onclick = function () {
+    if (menu.style.display === "none") {
+        menu.style.display = "block";
+    } else {
+        menu.style.display = "none";
+    }
+};
+</script>
+
+</body>
+</html>
